@@ -14,7 +14,7 @@ requests
 attrify
 html2text
 removebg
-aiohttp
+aiohttp==3.8.6
 telegraph
 pyromod==1.1
 youtube-search-python
