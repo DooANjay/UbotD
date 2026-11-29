@@ -57,7 +57,7 @@ async def main():
         await loadPlugins()
         await expiredUserbots()
         if "test" not in sys.argv:
-            await bot.idle()
+            await idle()
     except KeyboardInterrupt:
         logger.warning("BOT STOP....")
     finally:
