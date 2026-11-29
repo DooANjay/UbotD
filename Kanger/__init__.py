@@ -1,6 +1,6 @@
+import asyncio
 import logging
 import os
-import asyncio
 
 from aiohttp import ClientSession
 from pyrogram import *
@@ -11,7 +11,9 @@ from pyromod import listen
 
 from Kanger.config import *
 
-aiosession = ClientSession()
+loop = asyncio.new_event_loop()
+asyncio.set_event_loop(loop)
+aiosession = ClientSession(loop=loop)
 
 LOGS = logging.getLogger(__name__)
 
